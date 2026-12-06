@@ -37,8 +37,32 @@ hundred days for every real one, so it counts the nights you were there
 for instead. The seasons turn once a real week, and letters and the story
 are dated by them.
 
-**Is the game free?** Yes. All twenty shelters are open to everybody, and
-there are no ads and nothing to buy.
+**Is the game free?** The first three shelters are free to play for as
+long as you like, with no ads. One purchase, The whole road, opens the
+other seventeen for good, and there is nothing else to buy. It is in the
+menu (the cog at the top), under The whole road, and on the fourth
+shelter's card in the World tab.
+
+**I already had more than three shelters.** Before version 1.23.0 the whole
+road was open to everybody for a while. Every shelter you moved into then
+is yours to keep, with everything in it. The whole road opens the ones
+after them.
+
+**I bought the whole road, and it is closed again.** On a new phone, or
+after installing the game again, the game asks the store by itself when it
+starts, and opens the road if the same store account owns it. If it does
+not, open the menu, The whole road, and choose Restore a purchase. The
+phone has to be online and signed in to the store with the account that
+bought it.
+
+**No price is shown, or the store cannot be reached.** The price comes from
+the store, in your own currency, so the phone has to be online and signed
+in to the store. Try again in a little while.
+
+**Can I have my money back?** Refunds are given by the store that sold it:
+[reportaproblem.apple.com](https://reportaproblem.apple.com) for the App
+Store, or your order history in Google Play. After a refund the shelters
+you have moved into stay yours, and the ones after them close again.
 
 **My supply line is at level 10. Is that the end?** No. After level 10 it
 cannot get any longer, but it can be improved for ever: each level adds
@@ -51,6 +75,11 @@ again to come back.
 **The writing is too small.** Open the menu, then Screen, and choose a
 bigger text size. What people say is always drawn at a readable size,
 however far you zoom in or out.
+
+**Everything is too big, or too small.** On a phone or a tablet, open the
+menu, then Screen, and choose a Size of everything: the numbers, the
+buttons, the panel and the menu grow or shrink together, and the picture
+fills the screen either way. Smaller leaves more room for the picture.
 
 **What is anything for?** Tap the looking glass at the top, then tap whatever
 you are wondering about. Every job in the Restore tab also says what it
