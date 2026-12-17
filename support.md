@@ -1,7 +1,7 @@
 # Cozombie support
 
 Cozombie is a cozy idle game about restoring shelters after the end of the
-world, for iPhone, iPad and Android.
+world, for iPhone, iPad and Android. PVT Dynamics Kft. publishes the Android version on Google Play.
 
 ## Common questions
 
@@ -10,8 +10,16 @@ the Restore tab, room by room: Next up, at the top of it, is the next job
 you can start. A tap gathers what it lands on: the woodpile wood, the
 workbench parts, the garden food, anywhere else scrap. The power and water
 gauges at the top are the crank and the pump. The Supply tab sets up income that keeps
-coming while the game is closed, for up to eight hours. The menu (the cog
+coming while the game is closed, for up to eight hours at first. The menu (the cog
 at the top) has a short guide: How to play.
+
+**Where can I find a conversation I missed?** Open Lights on the road
+from Restore or World. Choose a shelter to read its conversations or see
+how it has changed since your first night there.
+
+**How do I get postcards?** Use Lend a hand to share a job with someone
+at a shelter. When the job is done, look in Lights on the road for their
+postcard. There is one to collect at each of the twenty shelters.
 
 **Where are the settings?** In the menu: the cog at the top of the picture.
 Sound and music, notifications, the screen, how builders behave, and
@@ -37,16 +45,15 @@ hundred days for every real one, so it counts the nights you were there
 for instead. The seasons turn once a real week, and letters and the story
 are dated by them.
 
-**Is the game free?** The first three shelters are free to play for as
-long as you like, with no ads. One purchase, The whole road, opens the
-other seventeen for good, and there is nothing else to buy. It is in the
-menu (the cog at the top), under The whole road, and on the fourth
-shelter's card in the World tab.
+**Is the game free?** You can play Underpass Nook for free for as long
+as you like. Finish restoring it for a peaceful ending. One purchase,
+The whole road, opens the remaining 19 shelters.
+You can buy it from the menu under The whole road, or from the Canopy
+House card in World. The button shows the price in your currency.
 
-**I already had more than three shelters.** Before version 1.23.0 the whole
-road was open to everybody for a while. Every shelter you moved into then
-is yours to keep, with everything in it. The whole road opens the ones
-after them.
+**What happens to shelters I already have?** You keep every shelter you
+have moved into and everything in it. If you already bought The whole
+road, you own the full game and do not need to buy it again.
 
 **I bought the whole road, and it is closed again.** On a new phone, or
 after installing the game again, the game asks the store by itself when it
@@ -61,8 +68,7 @@ in to the store. Try again in a little while.
 
 **Can I have my money back?** Refunds are given by the store that sold it:
 [reportaproblem.apple.com](https://reportaproblem.apple.com) for the App
-Store, or your order history in Google Play. After a refund the shelters
-you have moved into stay yours, and the ones after them close again.
+Store, or your order history in Google Play. After a refund, access to new paid shelters may be locked again.
 
 **My supply line is at level 10. Is that the end?** No. After level 10 it
 cannot get any longer, but it can be improved for ever: each level adds
@@ -127,8 +133,8 @@ slows scavenging and wood. Fog hides the dead from the turrets until they
 are close. On a night of snow or frost you need a stove or a fire pit and
 some wood, or everybody is cold and works more slowly the next day.
 
-**Does it carry on while it is closed?** Yes, for up to eight hours:
-supplies come in until the stores are full, jobs finish and builders start
+**Does it carry on while it is closed?** Yes. Research Shift rota to extend
+the limit from eight hours to ten. Supplies come in until the stores are full, jobs finish and builders start
 the next one. Whether builders choose their own jobs is in the menu, under
 Play. When you come back, the game lists what happened.
 
@@ -154,9 +160,9 @@ open the menu and choose Screen.
 
 **Where is my progress saved?** On your device, in the game's own storage.
 It is not synced between phones, and deleting the app deletes it. Your
-phone's own backup does include it (iCloud or a computer backup on iPhone
+phone's own backup may include it (iCloud or a computer backup on iPhone
 and iPad, the Google backup on Android), so restoring that backup onto a new
-phone brings your progress with it.
+phone may bring your progress with it.
 
 **How do I start again?** Open the menu, choose About and starting again,
 then Start again from nothing.
@@ -166,13 +172,8 @@ volume there too.
 
 ## Contact
 
-Something not working, a question, or an idea: open an issue at
-[github.com/tgergo1/cozombie-site/issues](https://github.com/tgergo1/cozombie-site/issues)
-(a free GitHub account is needed). Say which phone or tablet it is, and what
-happened.
+Email [contact@pvtdynamics.com](mailto:contact@pvtdynamics.com) with your device model, the game version and what happened. Please leave passwords and payment details out of your message.
 
-If the game ever says a save could not be used, it keeps a copy of it, set
-aside on your device: get in touch before starting again, in case it can
-be put right.
+If the game reports a problem with your save, contact us before starting again. The game keeps a recovery copy on your device that may help restore progress.
 
 See also the [privacy policy](privacy.md).
